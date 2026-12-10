@@ -4,24 +4,23 @@
 
 ## Requirements
 
-PowerShell 7 (`pwsh`). On macOS, install it with Homebrew:
+PowerShell. The script has been tested with PowerShell 7.
 
-```bash
-brew install powershell
-```
+- **Windows:** PowerShell is already installed. To get PowerShell 7, run `winget install --id Microsoft.PowerShell`.
+- **macOS:** PowerShell is not included and must be installed first. See [Running on macOS](#running-on-macos).
 
 ## Usage
 
-Run the script from a terminal with `pwsh`:
+Open a PowerShell window in the folder that contains the script and run:
 
-```bash
-pwsh ./JsonToFlatCsv.ps1 -InputFile addresses.json
+```powershell
+.\JsonToFlatCsv.ps1 -InputFile addresses.json
 ```
 
 This writes `addresses.csv` next to the input file. To choose the output file yourself:
 
-```bash
-pwsh ./JsonToFlatCsv.ps1 -InputFile addresses.json -OutputFile results.csv
+```powershell
+.\JsonToFlatCsv.ps1 -InputFile addresses.json -OutputFile results.csv
 ```
 
 | Parameter | Required | Description |
@@ -29,7 +28,30 @@ pwsh ./JsonToFlatCsv.ps1 -InputFile addresses.json -OutputFile results.csv
 | `-InputFile` | Yes | Path to the JSON file. |
 | `-OutputFile` | No | Path for the CSV file. Defaults to the input path with a `.csv` extension. An existing file is overwritten. |
 
-The parameters are also positional, so `pwsh ./JsonToFlatCsv.ps1 addresses.json results.csv` works too.
+The parameters are also positional, so `.\JsonToFlatCsv.ps1 addresses.json results.csv` works too.
+
+If Windows reports that running scripts is disabled on this system, allow scripts for your user account once and then run the command again:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
+
+## Running on macOS
+
+Install PowerShell with [Homebrew](https://brew.sh):
+
+```bash
+brew install powershell
+```
+
+Then run the script from Terminal through `pwsh`, using a forward slash in the path:
+
+```bash
+pwsh ./JsonToFlatCsv.ps1 -InputFile addresses.json
+pwsh ./JsonToFlatCsv.ps1 -InputFile addresses.json -OutputFile results.csv
+```
+
+The Windows form `.\JsonToFlatCsv.ps1` does not work in the macOS Terminal. The parameters and the output are the same on both systems.
 
 ## Input
 
@@ -77,6 +99,8 @@ becomes:
 - An empty JSON array produces an empty CSV file and a warning.
 
 ## Known limitations
+
+These were observed with PowerShell 7.
 
 - An array of whole numbers, such as `[1, 2, 3]`, stops the script with an error. Arrays of decimals, text and booleans work.
 - An array of arrays, such as `[[1, 2], [3]]`, also stops the script with an error.
