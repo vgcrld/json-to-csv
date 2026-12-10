@@ -1,0 +1,174 @@
+[
+  {
+    "id": 1,
+    "name": { "first": "Alice", "last": "Nguyen" },
+    "address": {
+      "street": "742 Evergreen Terrace",
+      "unit": null,
+      "city": "Springfield",
+      "state": "IL",
+      "postalCode": "62704",
+      "country": "US",
+      "geo": { "lat": 39.7817, "lng": -89.6501 }
+    },
+    "phones": [
+      { "type": "mobile", "number": "217-555-0142" }
+    ],
+    "tags": ["home", "billing"]
+  },
+  {
+    "id": 2,
+    "name": { "first": "Marcus", "last": "Bell" },
+    "address": {
+      "street": "1600 Maple Avenue",
+      "unit": "Apt 4B",
+      "city": "Columbus",
+      "state": "OH",
+      "postalCode": "43215",
+      "country": "US",
+      "geo": { "lat": 39.9612, "lng": -82.9988 }
+    },
+    "phones": [
+      { "type": "mobile", "number": "614-555-0178" },
+      { "type": "work", "number": "614-555-0103" }
+    ],
+    "tags": ["home"]
+  },
+  {
+    "id": 3,
+    "name": { "first": "Priya", "last": "Raman" },
+    "address": {
+      "street": "88 Harbor View Drive",
+      "unit": null,
+      "city": "Portland",
+      "state": "ME",
+      "postalCode": "04101",
+      "country": "US",
+      "geo": { "lat": 43.6591, "lng": -70.2568 }
+    },
+    "phones": [],
+    "tags": ["home", "shipping"]
+  },
+  {
+    "id": 4,
+    "name": { "first": "Daniel", "last": "Ortiz" },
+    "address": {
+      "street": "2301 Mission Street",
+      "unit": "Suite 210",
+      "city": "San Francisco",
+      "state": "CA",
+      "postalCode": "94110",
+      "country": "US",
+      "geo": { "lat": 37.7599, "lng": -122.4148 }
+    },
+    "phones": [
+      { "type": "work", "number": "415-555-0126" }
+    ],
+    "tags": ["office", "billing", "shipping"]
+  },
+  {
+    "id": 5,
+    "name": { "first": "Hannah", "last": "Cole" },
+    "address": {
+      "street": "15 Birchwood Lane",
+      "unit": null,
+      "city": "Asheville",
+      "state": "NC",
+      "postalCode": "28801",
+      "country": "US",
+      "geo": { "lat": 35.5951, "lng": -82.5515 }
+    },
+    "phones": [
+      { "type": "home", "number": "828-555-0191" },
+      { "type": "mobile", "number": "828-555-0164" }
+    ],
+    "tags": []
+  },
+  {
+    "id": 6,
+    "name": { "first": "Tomás", "last": "Herrera" },
+    "address": {
+      "street": "409 West 6th Street",
+      "unit": "Unit 12",
+      "city": "Austin",
+      "state": "TX",
+      "postalCode": "78701",
+      "country": "US",
+      "geo": { "lat": 30.2695, "lng": -97.7481 }
+    },
+    "phones": [
+      { "type": "mobile", "number": "512-555-0137" }
+    ],
+    "tags": ["home", "shipping"]
+  },
+  {
+    "id": 7,
+    "name": { "first": "Grace", "last": "Kim" },
+    "address": {
+      "street": "5720 Pine Ridge Road",
+      "unit": null,
+      "city": "Boulder",
+      "state": "CO",
+      "postalCode": "80301",
+      "country": "US",
+      "geo": { "lat": 40.0150, "lng": -105.2705 }
+    },
+    "phones": [
+      { "type": "mobile", "number": "303-555-0155" },
+      { "type": "work", "number": "303-555-0119" }
+    ],
+    "tags": ["home", "billing"]
+  },
+  {
+    "id": 8,
+    "name": { "first": "Owen", "last": "Fitzgerald" },
+    "address": {
+      "street": "31 Beacon Hill Court",
+      "unit": "Floor 3",
+      "city": "Boston",
+      "state": "MA",
+      "postalCode": "02108",
+      "country": "US",
+      "geo": { "lat": 42.3588, "lng": -71.0638 }
+    },
+    "phones": [
+      { "type": "work", "number": "617-555-0184" }
+    ],
+    "tags": ["office"]
+  },
+  {
+    "id": 9,
+    "name": { "first": "Leila", "last": "Haddad" },
+    "address": {
+      "street": "977 Lakeshore Boulevard",
+      "unit": null,
+      "city": "Madison",
+      "state": "WI",
+      "postalCode": "53703",
+      "country": "US",
+      "geo": { "lat": 43.0731, "lng": -89.4012 }
+    },
+    "phones": [
+      { "type": "home", "number": "608-555-0112" }
+    ],
+    "tags": ["home", "billing", "shipping"]
+  },
+  {
+    "id": 10,
+    "name": { "first": "Samuel", "last": "Park" },
+    "address": {
+      "street": "1204 Cedar Street",
+      "unit": "Apt 9",
+      "city": "Seattle",
+      "state": "WA",
+      "postalCode": "98101",
+      "country": "US",
+      "geo": { "lat": 47.6101, "lng": -122.3344 }
+    },
+    "phones": [
+      { "type": "mobile", "number": "206-555-0168" },
+      { "type": "work", "number": "206-555-0149" }
+    ],
+    "tags": ["home"]
+  }
+]
